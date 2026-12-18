@@ -179,4 +179,14 @@ export const skills: SkillEntry[] = [
     origin: 'forked',
     upstream: 'deanpeters/Product-Manager-Skills',
   },
+  {
+    name: 'AI Product Academy Toolkit',
+    kind: 'skill',
+    summary:
+      'AI Product Management toolkit by AI Product Academy — frameworks, templates, and resources for building AI-powered products.',
+    repo: 'https://github.com/ShashankPandey9681/ai-product-academy-toolkit',
+    tags: ['AI', 'Product Management', 'Toolkit', 'Frameworks'],
+    origin: 'forked',
+    upstream: 'AI-Product-Academy/ai-product-academy-toolkit',
+  },
 ];
